@@ -11,14 +11,12 @@ wheels/
 
 # Jupyter
 .ipynb_checkpoints/
-*.ipynb
 
 # Environment
 .env
 .env.*
 
 # Data files
-*.parquet
 *.csv
 *.feather
 *.arrow
