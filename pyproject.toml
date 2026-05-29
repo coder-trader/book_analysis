@@ -1,0 +1,26 @@
+[project]
+name = "book-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "polars",
+    "numpy",
+    "scipy",
+    "plotly",
+    "matplotlib",
+    "scikit-learn",
+    "statsmodels",
+    "arch",
+    "pandas-ta",
+    "vectorbt",
+    "QuantLib",
+    "jupyterlab",
+    "ipywidgets",
+    "httpx",
+    "python-dotenv",
+    "loguru",
+    "numba",
+    "pyarrow",
+]
